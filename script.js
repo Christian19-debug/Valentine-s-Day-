@@ -73,10 +73,10 @@ function getNoMessage(count) {
   const messages = [
     "No",
     "Are you sure?",
-    "Pookie please",
-    "Don't do this to me :(",
-    "You're breaking my heart",
-    "I'm gonna cry...",
+    "Fiona please",
+    "Pleasee :(( Kas a ra bitaw Valentine's Day sa isa ka tuig",
+    "Sayang ang imong valentine's day ug wala ko :(((",
+    "Awits bawi nalang next life :((((((",
   ];
 
   return messages[Math.min(count, messages.length - 1)];
